@@ -1,0 +1,7 @@
+package interfaces.elements;
+
+import org.openqa.selenium.By;
+public interface RadioButton {
+    public static final String RADIO_BY_LABEL = "//label[contains(@for,'%s')]";
+    public static final String OUTPUT_TEXT = "//span[@class='text-success']";
+}
